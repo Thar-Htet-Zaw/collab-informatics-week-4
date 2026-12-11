@@ -1,4 +1,4 @@
-/ ITX 4112 Week 4 Lab: Collaborative JSON Clinic Board
+// ITX 4112 Week 4 Lab: Collaborative JSON Clinic Board
 // Partner B (Browser developer) completes TODO 3 to TODO 8 in this file.
 // Look for the lines marked  // TODO  and replace the placeholder code.
  
